@@ -1,0 +1,133 @@
+# ============================================================
+# CLOP-DiT .gitignore — GitHub-ready (strict binary blocking)
+# ============================================================
+
+# === Python ===
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+.pytest_cache/
+
+# === Binary safeguards (prevent accidental large-file commits) ===
+*.pth
+*.pt
+*.onnx
+*.safetensors
+*.npy
+*.npz
+*.h5ad
+*.h5
+*.hdf5
+*.parquet
+*.feather
+*.pkl
+*.pickle
+
+# === Data (large files) ===
+data/*
+# Lane C strict-OOD provenance: tracked text/CSV metadata, h5ad stays ignored
+
+# === Model weights ===
+models/scgpt_human/
+models/scgpt_pancancer/
+models/checkpoints/
+!models/checkpoints/.gitkeep
+models/baselines/
+
+# === Generated outputs ===
+results/
+logs/
+figures/
+figures_v*/
+generated_*.h5ad
+/experiments/
+
+configs/archive/
+scripts/archive/
+
+the notes
+prd.json
+progress.txt
+
+prompts.md
+*.prompt.md
+
+# === LaTeX auxiliary files ===
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.toc
+*.synctex.gz
+articles/*.aux
+articles/*.log
+articles/*.out
+articles/*.toc
+articles/*.synctex.gz
+articles/*.fdb_latexmk
+articles/*.fls
+articles/*.bbl
+articles/*.blg
+
+# === Nuxt / Node (if any remain) ===
+node_modules/
+.nuxt/
+.output/
+package-lock.json
+
+# === Jupyter ===
+.ipynb_checkpoints/
+
+# === IDE ===
+.vscode/
+.idea/
+
+# === OS ===
+.DS_Store
+Thumbs.db
+
+# === Environment ===
+.env
+
+articles/
+articles_*/
+"articles_* copy/"
+articles.zip
+LaTeX_Template*/
+cover_letter*.md
+cover_letter*.pdf
+cover_letter*.tex
+ZENODO_WORKFLOW.md
+
+# === Intermediate project markdown files ===
+PIPELINE.md
+CONTRIBUTING.md
+REPRODUCIBILITY.md
+VERSIONS.md
+IMPROVEMENT_PLAN.md
+AUDIT_INDEX.md
+FOLDER_REVIEW.md
+
+# === Fetched reference articles ===
+references/
+
+# === Fonts (copyrighted, not distributable) ===
+fonts/
+*.ttf
+
+docs/
+
+scripts/pipeline/generate_folder_audit_reports.py
+scripts/analysis/audit_data.py
+
+# === VCD tooling ===
+# scivcd/      — public sub-package (TRACKED; advertised via .pre-commit-hooks.yaml)
+scripts/vcd/
