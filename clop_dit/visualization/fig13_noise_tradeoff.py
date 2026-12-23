@@ -140,7 +140,7 @@ def plot_panel_l(
         ax1.scatter([noise_scales[best_idx]], [fds[best_idx]], color="black", s=28, zorder=12)
         summary_chunks.append(f"Best FD \u03b5={noise_scales[best_idx]:.2f}: {fds[best_idx]:.3f}")
 
-    # Summary footer removed per revision; information moved to LaTeX caption
+    # Summary footer left out; information moved to LaTeX caption
     # if summary_chunks:
     #     fig.text(0.5, 0.015, " | ".join(summary_chunks), ...)
 

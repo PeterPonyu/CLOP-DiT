@@ -48,12 +48,12 @@ class TestArticleFigureManifest:
             "fig08b_de_concordance",
             "fig09a_variance_matching",
             "fig09b_gene_gene_correlation",
-            "figS_lane_c_zero_shot",
+            "figS_zero_shot",
             "figS01_supplementary_validation",
             "figS02_expression_diagnostics",
-            "figS_lane_a1_knn_family_heatmap",
-            "figS_lane_a2_organism_stratified",
-            "figS_lane_b3_forced_scarcity",
+            "figS_knn_family_heatmap",
+            "figS_organism_stratified",
+            "figS_forced_scarcity",
         }
         for name in expected:
             assert name in ARTICLE_FIGURE_BASENAMES, f"Missing basename: {name}"

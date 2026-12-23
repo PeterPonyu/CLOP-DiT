@@ -151,12 +151,12 @@ def run_gene_gene_correlation_figure():
     )
 
 
-def run_lane_c_zero_shot_figure():
+def run_zero_shot_figure():
     """Generate the Section 3.13 strict-OOD bar chart."""
     return _run_external_script(
-        "scripts/analysis/lane_c_zero_shot_figure.py",
-        "figS_lane_c_zero_shot.pdf",
-        "figS_lane_c_zero_shot.pdf",
+        "scripts/analysis/zero_shot_figure.py",
+        "figS_zero_shot.pdf",
+        "figS_zero_shot.pdf",
     )
 
 
@@ -708,7 +708,7 @@ def main():
         saved.append(gg)
 
     # 7b. Section 3.13 strict-OOD
-    lc = run_lane_c_zero_shot_figure()
+    lc = run_zero_shot_figure()
     if lc:
         saved.append(lc)
 

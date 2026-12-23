@@ -224,7 +224,7 @@ def plot_clustering_panel(
         [1.10, 1.35, 0.82],
         gap=[0.028, 0.018],
     )
-    # suptitle removed per revision; title information moved to LaTeX caption
+    # suptitle left out; title information moved to LaTeX caption
 
     ax = ax_rect_1.add_axes(fig)
     add_panel_label(ax, 'a', x=-0.12, y=1.08)
@@ -324,7 +324,7 @@ def plot_classifier_panel(
     gen_acc = classifier_data.get("gen_accuracy", 0)
     gen_f1 = classifier_data.get("gen_f1", 0)
     disc_auc = classifier_data.get("discriminator_auc", 0)
-    # suptitle and stats banner removed per revision; title information moved to LaTeX caption
+    # suptitle and stats banner left out; title information moved to LaTeX caption
 
     ax = ax_rect_1.add_axes(fig)
     add_panel_label(ax, 'a', x=-0.12, y=1.08)

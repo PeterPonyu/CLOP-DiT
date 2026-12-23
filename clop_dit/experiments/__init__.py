@@ -1,4 +1,4 @@
-# experiments/__init__.py — Experiment modules for CLOP-DiT master plan
+# experiments/__init__.py — Experiment modules for CLOP-DiT
 """
 Experiment modules for CLOP-DiT evaluation and application studies.
 

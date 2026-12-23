@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
-"""Lane A-1 KNN family confusion heatmap (manuscript supplementary figure).
+"""Confusion of cell families under nearest neighbours, heatmap (supplementary figure).
 
 Shows the 10x10 family-level confusion matrix for generated embeddings,
 highlighting within-family (diagonal) errors as "graceful degradation".
 Includes a row-marginal bar showing within-family error fraction per family.
 
-Input : revision/experiments/lane_a_analysis/a1_knn_confusion/knn_confusion.json
-        revision/experiments/lane_a_analysis/a1_knn_confusion/family_taxonomy.yaml
-Output: results/figures/figS_lane_a1_knn_family_heatmap.{png,pdf}
+Input : experiments/knn_confusion/knn_confusion.json
+        experiments/knn_confusion/family_taxonomy.yaml
+Output: results/figures/figS_knn_family_heatmap.{png,pdf}
 """
 from __future__ import annotations
 
@@ -43,7 +43,7 @@ FAMILY_LABELS = {
 def main() -> None:
     apply_style()
 
-    data_path = REPO / "revision/experiments/lane_a_analysis/a1_knn_confusion/knn_confusion.json"
+    data_path = REPO / "experiments/knn_confusion/knn_confusion.json"
     data = json.loads(data_path.read_text())
 
     cm_data = data["confusion_matrix_family"]
@@ -170,7 +170,7 @@ def main() -> None:
         y=0.96,
     )
 
-    out_png = REPO / "results/figures/figS_lane_a1_knn_family_heatmap.png"
+    out_png = REPO / "results/figures/figS_knn_family_heatmap.png"
     save_with_vcd(fig, out_png, dpi=300)
     plt.close(fig)
     print(f"wrote {out_png}")

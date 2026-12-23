@@ -30,7 +30,7 @@ build/
 
 # === Data (large files) ===
 data/*
-# Lane C strict-OOD provenance: tracked text/CSV metadata, h5ad stays ignored
+# The list of the held-out tissues is kept, their h5ad files are not
 
 # === Model weights ===
 models/scgpt_human/

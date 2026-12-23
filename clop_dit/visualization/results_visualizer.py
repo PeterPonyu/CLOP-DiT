@@ -592,7 +592,7 @@ class ResultsVisualizer:
         layout = bind_figure_region(fig, (0.02, 0.04, 0.98, 0.96))
         top_row, bottom_row = layout.split_rows([1.0, 1.0], hspace=0.14)
         top_left, top_right = top_row.split_cols(2, wspace=0.04)
-        # suptitle removed per revision; title information moved to LaTeX caption
+        # suptitle left out; title information moved to LaTeX caption
 
         for col, (_, image) in enumerate(images):
             ax = [top_left, top_right][col].add_axes(fig)

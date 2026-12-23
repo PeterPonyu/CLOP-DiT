@@ -265,7 +265,7 @@ def plot_marker_violin_grid(
         row, col = idx // n_cols, idx % n_cols
         axes[row, col].set_visible(False)
 
-    # suptitle removed per revision; title information moved to LaTeX caption
+    # suptitle left out; title information moved to LaTeX caption
     safe_name = ct_name.replace(" ", "_").replace("/", "_").replace("+", "plus")
     save_with_vcd(fig, output_dir / f"markers_{safe_name}.png", dpi=200, close=True)
     logger.info(f"  Saved: markers_{safe_name}.png ({n_markers} markers, {n_rows}x{n_cols} grid)")
@@ -471,7 +471,7 @@ def plot_discriminative_genes_grid(gene_names, gen_expr_dict, output_dir, max_co
         row, col = idx // n_cols, idx % n_cols
         axes[row, col].set_visible(False)
 
-    # suptitle removed per revision; title information moved to LaTeX caption
+    # suptitle left out; title information moved to LaTeX caption
     save_with_vcd(fig, output_dir / "discriminative_genes.png", dpi=200, close=True)
     logger.info(f"  Saved: discriminative_genes.png ({n_rows}x{n_cols} grid)")
 
@@ -540,7 +540,7 @@ def plot_distribution_comparison(
         row, col = idx // n_cols, idx % n_cols
         axes[row, col].set_visible(False)
 
-    # suptitle removed per revision; title information moved to LaTeX caption
+    # suptitle left out; title information moved to LaTeX caption
     save_with_vcd(fig, output_dir / "distribution_comparison.png", dpi=200, close=True)
     logger.info(f"  Saved: distribution_comparison.png ({len(key_markers)} markers)")
 
@@ -602,7 +602,7 @@ def plot_correlation_scatter(real_expr, gen_expr_dict, gene_names, output_dir, m
         row, col = idx // n_cols, idx % n_cols
         axes[row, col].set_visible(False)
 
-    # suptitle removed per revision; title information moved to LaTeX caption
+    # suptitle left out; title information moved to LaTeX caption
     save_with_vcd(fig, output_dir / "correlation_scatter.png", dpi=200, close=True)
     logger.info(f"  Saved: correlation_scatter.png")
 

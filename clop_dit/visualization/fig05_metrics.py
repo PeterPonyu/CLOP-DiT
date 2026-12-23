@@ -382,7 +382,7 @@ def plot_metrics_summary(
     top_row, bottom_row = layout.split_rows(2, hspace=0.34)
     top_left, top_right = top_row.split_cols([1.12, 1.0], wspace=0.50)
     bottom_left, bottom_right = bottom_row.split_cols([1.12, 1.0], wspace=0.44)
-    # Note: Figure-level title removed per revision requirements
+    # Note: no title is drawn for the whole figure
 
     # Map from display metric names to bootstrap_cis keys
     _bci_key_map = {

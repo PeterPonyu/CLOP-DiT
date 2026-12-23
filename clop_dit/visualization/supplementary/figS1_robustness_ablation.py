@@ -364,7 +364,7 @@ def _draw_ood_showcase(fig: plt.Figure, region, ood_path: Path) -> None:
 
     # Sanitized, publication-quality display labels for free-form prompt IDs.
     # The raw prompt text is deliberately NOT rendered in the figure to avoid
-    # baking internal test strings into the submission manuscript PDF.
+    # printing test strings into the figure.
     display_labels = {
         "informal cd8": ("CD8 T cell", "Colloquial sentence"),
         "informal macrophage": ("Macrophage", "Colloquial sentence"),

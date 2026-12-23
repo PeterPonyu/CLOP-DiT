@@ -1,8 +1,8 @@
 """
-Lane A2 — Organism-stratified boxplots (human_only / mouse_only / dual).
+Organism-stratified boxplots (human_only / mouse_only / dual).
 
 Output:
-  results/figures/figS_lane_a2_organism_stratified.pdf  (+ .png)
+  results/figures/figS_organism_stratified.pdf  (+ .png)
 
 Six panels (2x3 grid):
   (a) centroid_cosine    (b) frechet_distance   (c) diversity_ratio
@@ -31,11 +31,11 @@ sys.path.insert(0, str(REPO_ROOT))
 from clop_dit.utils.paths import FIG_DIR
 from clop_dit.visualization.style import apply_style, save_with_vcd
 
-DATA_DIR = REPO_ROOT / "revision/experiments/lane_a_analysis/a2_organism_split"
+DATA_DIR = REPO_ROOT / "experiments/organism_split"
 CSV_PATH = DATA_DIR / "organism_per_type_table.csv"
 JSON_PATH = DATA_DIR / "organism_split.json"
 
-OUT_STEM = FIG_DIR / "figS_lane_a2_organism_stratified"
+OUT_STEM = FIG_DIR / "figS_organism_stratified"
 
 # Colorblind-safe palette
 COLORS = {
@@ -79,7 +79,7 @@ def _mannwhitney_p(a: np.ndarray, b: np.ndarray) -> float | None:
 
 
 def _load_json_pairwise_pvalues() -> dict[str, float]:
-    """Load authoritative human-vs-mouse p-values from the Lane A2 JSON."""
+    """Load authoritative human-vs-mouse p-values from the JSON file."""
     if not JSON_PATH.exists():
         return {}
     try:

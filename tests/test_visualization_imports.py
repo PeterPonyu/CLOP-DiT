@@ -16,9 +16,7 @@ import pytest
 def test_subpackage_modules_importable(subpackage_name: str) -> None:
     """Every module under `clop_dit/visualization/<subpackage_name>/` must import cleanly.
 
-    Parameterized over the two subdirs created by Track A of the viz-cleanup
-    plan. Any future subdir relocation should add its name to the parametrize
-    list so the same guard applies.
+    Add the name of a new subpackage to the list above.
     """
     pkg = importlib.import_module(f"clop_dit.visualization.{subpackage_name}")
     failures = []

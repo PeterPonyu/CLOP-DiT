@@ -20,9 +20,7 @@ from pathlib import Path
 from typing import Dict, List, Tuple
 
 # Single source of truth: article display figures and their delivered component
-# PDFs (no suffix). Order matches the revised manuscript sequence, including the
-# strict-OOD figure promoted into the main revised article body and the
-# supplementary follow-up figures added in the 2026-04-17 evidence pass.
+# PDFs (no suffix), in the order of the article.
 #
 # The manuscript uses article-index-aware component names:
 #   fig01 -> fig01a_*, fig01b_*
@@ -54,12 +52,12 @@ ARTICLE_DISPLAY_FIGURE_COMPONENTS: Dict[str, Tuple[str, ...]] = {
     ),
     "fig08": ("fig08a_downstream_validation", "fig08b_de_concordance"),
     "fig09": ("fig09a_variance_matching", "fig09b_gene_gene_correlation"),
-    "figS_lane_c": ("figS_lane_c_zero_shot",),
+    "figS_zero_shot": ("figS_zero_shot",),
     "figS01": ("figS01_supplementary_validation",),
     "figS02": ("figS02_expression_diagnostics",),
-    "figS_lane_a1": ("figS_lane_a1_knn_family_heatmap",),
-    "figS_lane_a2": ("figS_lane_a2_organism_stratified",),
-    "figS_lane_b3": ("figS_lane_b3_forced_scarcity",),
+    "figS_knn_family": ("figS_knn_family_heatmap",),
+    "figS_organism": ("figS_organism_stratified",),
+    "figS_scarcity": ("figS_forced_scarcity",),
 }
 
 MAIN_ARTICLE_DISPLAY_STEMS: Tuple[str, ...] = (
@@ -72,14 +70,14 @@ MAIN_ARTICLE_DISPLAY_STEMS: Tuple[str, ...] = (
     "fig07",
     "fig08",
     "fig09",
-    "figS_lane_c",
+    "figS_zero_shot",
 )
 SUPPLEMENTARY_DISPLAY_STEMS: Tuple[str, ...] = (
     "figS01",
     "figS02",
-    "figS_lane_a1",
-    "figS_lane_a2",
-    "figS_lane_b3",
+    "figS_knn_family",
+    "figS_organism",
+    "figS_scarcity",
 )
 
 COMPOSED_MULTI_PANEL_STEMS: Tuple[str, ...] = (
@@ -103,7 +101,7 @@ UNIFIED_POLICY_STEMS: Tuple[str, ...] = (
     "fig08",
     "fig09",
     *SUPPLEMENTARY_DISPLAY_STEMS,
-    "figS_lane_c",
+    "figS_zero_shot",
 )
 
 _SOURCE_BASENAMES: List[str] = [
@@ -140,12 +138,12 @@ ARTICLE_FIGURE_PRODUCERS: List[Tuple[str, str]] = [
     ("fig08b_de_concordance", "clop_dit/visualization/fig18_de_concordance.py"),
     ("fig09a_variance_matching", "scripts/analysis/variance_matching_pilot.py"),
     ("fig09b_gene_gene_correlation", "scripts/analysis/gene_gene_correlation.py"),
-    ("figS_lane_c_zero_shot", "scripts/analysis/lane_c_zero_shot_figure.py"),
+    ("figS_zero_shot", "scripts/analysis/zero_shot_figure.py"),
     ("figS01_supplementary_validation", "clop_dit/visualization/figS01_supplementary_validation.py"),
     ("figS02_expression_diagnostics", "clop_dit/visualization/figS02_expression_diagnostics.py"),
-    ("figS_lane_a1_knn_family_heatmap", "scripts/analysis/lane_a1_knn_family_heatmap.py"),
-    ("figS_lane_a2_organism_stratified", "scripts/analysis/lane_a2_organism_boxplot.py"),
-    ("figS_lane_b3_forced_scarcity", "scripts/analysis/lane_b3_forced_scarcity_figure.py"),
+    ("figS_knn_family_heatmap", "scripts/analysis/knn_family_heatmap.py"),
+    ("figS_organism_stratified", "scripts/analysis/organism_boxplot.py"),
+    ("figS_forced_scarcity", "scripts/analysis/forced_scarcity_figure.py"),
 ]
 
 _N_FIGURES = len(ARTICLE_FIGURE_BASENAMES)

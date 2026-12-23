@@ -146,7 +146,7 @@ def plot_embedding_space_merged(
     fig = plt.figure(figsize=(14.8, 4.6 * n_rows))
     layout = bind_figure_region(fig, (0.05, 0.08, 0.97, 0.97))
     row_regions = layout.split_rows(n_rows, hspace=0.18)
-    # suptitle removed per revision; title information moved to LaTeX caption
+    # suptitle left out; title information moved to LaTeX caption
     row = 0
 
     if has_b:
@@ -632,7 +632,7 @@ def plot_real_vs_generated(
         [0.92, 0.92, 1.02],
         gap=[0.020, 0.040],
     )
-    # suptitle removed per revision; title information moved to LaTeX caption
+    # suptitle left out; title information moved to LaTeX caption
 
     ax_e1 = None
     ax_e2 = None

@@ -270,7 +270,7 @@ def plot_per_type_generation(
             )
             placed_data_coords.append((x_vals[i], cos_array[i]))
             annotated += 1
-    # Panel G (third sub-panel): user requested larger fonts (+2 pt) for
+    # Panel G (third sub-panel): larger fonts (+2 pt) for
     # improved legibility; keep panels E/F at their default sizes.
     ax.set_xlabel("log10(Number of Real Cells)", fontsize=13)
     ax.set_ylabel("Centroid Cosine Similarity", fontsize=13)

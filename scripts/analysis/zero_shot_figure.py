@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
-"""Lane C zero-shot strict-OOD bar chart (manuscript supplementary figure).
+"""Zero-shot accuracy in held-out tissues, bar chart (supplementary figure).
 
 Renders per-cell-type nearest-centroid accuracy from the zero-shot
 evaluation, grouped by tissue, with random-chance reference lines.
 
-Input : revision/experiments/lane_c_data/zero_shot_results.json
-Output: results/figures/figS_lane_c_zero_shot.{png,pdf}
+Input : experiments/zero_shot/zero_shot_results.json
+Output: results/figures/figS_zero_shot.{png,pdf}
 """
 from __future__ import annotations
 
@@ -24,7 +24,7 @@ from clop_dit.visualization.style import apply_style, add_panel_label, save_with
 
 def main() -> None:
     apply_style()
-    results_path = REPO / "revision/experiments/lane_c_data/zero_shot_results.json"
+    results_path = REPO / "experiments/zero_shot/zero_shot_results.json"
     data = json.loads(results_path.read_text())
 
     tissue_ids = ["CENSUS_KIDNEY", "CENSUS_CEREBELLUM", "CENSUS_TESTIS_FETAL"]
@@ -41,7 +41,7 @@ def main() -> None:
     }
     # Random baselines follow the full real-tissue vocabularies used by
     # nearest-centroid scoring, not just the prompted/evaluated rows shown
-    # in this compact figure. See revision/experiments/lane_c_data/
+    # in this compact figure. See experiments/zero_shot/
     # zero_shot_summary.md for the 7/18/2 denominators.
     random_denominators = {
         "CENSUS_KIDNEY": 7,
@@ -152,7 +152,7 @@ def main() -> None:
     axes[-1].set_xlabel("Nearest-centroid accuracy (generated -> real OOD type)", fontsize=10.5)
     plt.subplots_adjust(left=0.24, right=0.98, top=0.92, bottom=0.10, hspace=0.55)
 
-    out_png = REPO / "results/figures/figS_lane_c_zero_shot.png"
+    out_png = REPO / "results/figures/figS_zero_shot.png"
     save_with_vcd(fig, out_png, dpi=300)
     plt.close(fig)
     print(f"wrote {out_png}")

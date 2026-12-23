@@ -79,7 +79,7 @@ CHECKPOINT_DIR = _get_path(
     PROJECT_ROOT / "models" / "checkpoints",
 )
 
-# Optional paths from pipeline config (no env names in plan; use same pattern)
+# Optional paths from the pipeline config
 _pipeline = _load_pipeline_config()
 PROCESSED_H5AD_DIR = _resolve_path(
     _pipeline.get("processed_h5ad_dir", "data/processed_h5ad")

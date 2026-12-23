@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Lane B3 forced-scarcity augmentation sweep figure (manuscript supplementary).
+"""Forced-scarcity augmentation sweep (supplementary figure).
 
 Shows rare-cell F1 vs augmentation ratio for five strategies under two
 scarcity regimes: natural scarcity (baseline ~0.92) and forced scarcity
@@ -9,10 +9,10 @@ Panel (a): Megakaryocytes (gid 51)
 Panel (b): Ameloblasts   (gid 64)
 
 Inputs:
-  revision/experiments/lane_b_retrain/b3_mixing_sweep/mixing_sweep.json
-  revision/experiments/lane_b_retrain/b3_mixing_sweep/forced_scarcity_sweep.json
+  experiments/mixing_sweep/mixing_sweep.json
+  experiments/mixing_sweep/forced_scarcity_sweep.json
 Output:
-  results/figures/figS_lane_b3_forced_scarcity.{png,pdf}
+  results/figures/figS_forced_scarcity.{png,pdf}
 """
 from __future__ import annotations
 
@@ -164,13 +164,13 @@ def make_figure(
 def main() -> None:
     apply_style()
 
-    nat_path = REPO / "revision/experiments/lane_b_retrain/b3_mixing_sweep/mixing_sweep.json"
-    frc_path = REPO / "revision/experiments/lane_b_retrain/b3_mixing_sweep/forced_scarcity_sweep.json"
+    nat_path = REPO / "experiments/mixing_sweep/mixing_sweep.json"
+    frc_path = REPO / "experiments/mixing_sweep/forced_scarcity_sweep.json"
 
     natural_data = json.loads(nat_path.read_text())
     forced_data = json.loads(frc_path.read_text())
 
-    out_path = REPO / "results/figures/figS_lane_b3_forced_scarcity"
+    out_path = REPO / "results/figures/figS_forced_scarcity"
     out_path.parent.mkdir(parents=True, exist_ok=True)
 
     fig = make_figure(natural_data, forced_data)

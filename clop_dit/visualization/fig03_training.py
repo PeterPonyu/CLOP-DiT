@@ -109,7 +109,7 @@ def plot_clop_training(
     top_row, bottom_row = layout.split_rows(2, hspace=0.34)
     top_left, top_right = top_row.split_cols(2, wspace=0.34)
     bottom_left, bottom_right = bottom_row.split_cols(2, wspace=0.34)
-    # Note: Figure-level title removed per revision requirements; panel labels added below
+    # Note: no title is drawn for the whole figure; panel labels added below
 
     # ── A1: Loss curves ──
     ax_a1 = top_left.add_axes(fig)
@@ -253,7 +253,7 @@ def plot_dit_training(
     top_row, bottom_row = layout.split_rows(2, hspace=0.34)
     top_left, top_right = top_row.split_cols(2, wspace=0.34)
     bottom_left, bottom_right = bottom_row.split_cols(2, wspace=0.34)
-    # Note: Figure-level title removed per revision requirements; panel labels added below
+    # Note: no title is drawn for the whole figure; panel labels added below
 
     # ── C1: Loss ──
     ax_c1 = top_left.add_axes(fig)
@@ -383,7 +383,7 @@ def plot_training_dynamics_combined(
     top_row, bottom_row = layout.split_rows([1, 1], hspace=0.48)
     top_cols = top_row.split_cols([1.0, 1.0, 1.0, 1.2], wspace=0.42)
     bottom_cols = bottom_row.split_cols([1.0, 1.0, 1.0, 1.2], wspace=0.42)
-    # Note: Figure-level title removed per revision requirements; panel labels added below
+    # Note: no title is drawn for the whole figure; panel labels added below
 
     # ════════════════════════════════════════════════════════════
     # Top row: CLOP (4 panels spanning columns 0-3)

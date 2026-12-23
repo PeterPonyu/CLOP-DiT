@@ -83,7 +83,7 @@ def plot_expression_correlation(
     spearman_rho = metrics["gene_correlation"]["spearman_rho"]
 
     fig = plt.figure(figsize=(12.0, 6.8))
-    # Note: Figure-level title removed per revision requirements; stats moved to caption
+    # Note: no title is drawn for the whole figure; stats moved to caption
     layout = bind_figure_region(fig, (0.07, 0.12, 0.93, 0.94))
     top_row, bottom_row = layout.split_rows(2, hspace=0.50)
     top_left, top_right = top_row.split_cols([0.86, 1.14], gap=0.050)

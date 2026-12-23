@@ -86,7 +86,7 @@ def plot_expression_analysis(
     top_row, bottom_row = layout.split_rows([0.92, 1.00], hspace=0.55)
     top_left, top_right = top_row.split_cols([1.00, 1.02], gap=0.050)
     bottom_left, bottom_right = bottom_row.split_cols([1.02, 0.98], gap=0.060)
-    # Note: Figure-level title removed per revision requirements; stats moved to caption
+    # Note: no title is drawn for the whole figure; stats moved to caption
 
     # -- I1: CV scatter (real vs gen) with gene labels --
     ax1 = top_left.add_axes(fig)
