@@ -25,6 +25,12 @@ KNN-1 is reported over the 69-class problem with random chance ≈ 0.0145; CLOP-
 
 The reported strength of CLOP-DiT is controllable structured-metadata-conditioned generation. The reported limitations are that within-type variance and gene–gene correlation are only weakly preserved, and that a Gaussian mean-matching baseline outperforms CLOP-DiT on the nine shared distributional metrics.
 
+## Result files
+
+`results/` holds the numbers behind the article: generation metrics (`generation_metrics.json`, `expression_metrics.json`), baselines (`baseline_metrics.json`, `benchmark_report.json`), bootstrap intervals (`bootstrap_cis.json`), repeated training with several seeds (`multi_seed/`), marker genes from external databases (`marker_independence/`), prompts for cell types outside the training set (`ood_evaluation/`), conditioning (`conditioning_ablation/`) and rare-cell augmentation (`rare_cell_augmentation/`).
+
+`experiments/` holds the additional analyses, each with its script and its output; see `experiments/README.md`.
+
 ## Installation
 
 The model code is published on PyPI as `clop-dit`; the import name is `clop_dit`.

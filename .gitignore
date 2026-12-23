@@ -40,17 +40,14 @@ models/checkpoints/
 models/baselines/
 
 # === Generated outputs ===
-results/
 logs/
 figures/
 figures_v*/
 generated_*.h5ad
-/experiments/
 
 configs/archive/
 scripts/archive/
 
-the notes
 prd.json
 progress.txt
 
