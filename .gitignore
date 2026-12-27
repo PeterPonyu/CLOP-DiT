@@ -1,5 +1,5 @@
 # ============================================================
-# CLOP-DiT .gitignore — GitHub-ready (strict binary blocking)
+# CLOP-DiT .gitignore
 # ============================================================
 
 # === Python ===
@@ -45,41 +45,6 @@ figures/
 figures_v*/
 generated_*.h5ad
 
-configs/archive/
-scripts/archive/
-
-prd.json
-progress.txt
-
-prompts.md
-*.prompt.md
-
-# === LaTeX auxiliary files ===
-*.aux
-*.bbl
-*.blg
-*.fdb_latexmk
-*.fls
-*.log
-*.out
-*.toc
-*.synctex.gz
-articles/*.aux
-articles/*.log
-articles/*.out
-articles/*.toc
-articles/*.synctex.gz
-articles/*.fdb_latexmk
-articles/*.fls
-articles/*.bbl
-articles/*.blg
-
-# === Nuxt / Node (if any remain) ===
-node_modules/
-.nuxt/
-.output/
-package-lock.json
-
 # === Jupyter ===
 .ipynb_checkpoints/
 
@@ -94,37 +59,6 @@ Thumbs.db
 # === Environment ===
 .env
 
-articles/
-articles_*/
-"articles_* copy/"
-articles.zip
-LaTeX_Template*/
-cover_letter*.md
-cover_letter*.pdf
-cover_letter*.tex
-ZENODO_WORKFLOW.md
-
-# === Intermediate project markdown files ===
-PIPELINE.md
-CONTRIBUTING.md
-REPRODUCIBILITY.md
-VERSIONS.md
-IMPROVEMENT_PLAN.md
-AUDIT_INDEX.md
-FOLDER_REVIEW.md
-
-# === Fetched reference articles ===
-references/
-
 # === Fonts (copyrighted, not distributable) ===
 fonts/
 *.ttf
-
-docs/
-
-scripts/pipeline/generate_folder_audit_reports.py
-scripts/analysis/audit_data.py
-
-# === VCD tooling ===
-# scivcd/      — public sub-package (TRACKED; advertised via .pre-commit-hooks.yaml)
-scripts/vcd/
