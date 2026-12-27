@@ -1,9 +1,6 @@
 """Integrated Supplementary Figure S1 composed directly in Python.
 
-This module replaces the manuscript-side LaTeX stitching of three separate PDF
-assets with a single Matplotlib-composed appendix figure. The layout preserves
-all panels (a--l) while giving the downstream and decoder panels more usable
-space and consistent geometry.
+The module draws panels a--l in one Matplotlib figure.
 """
 
 from __future__ import annotations

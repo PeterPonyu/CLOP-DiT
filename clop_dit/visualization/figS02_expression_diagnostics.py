@@ -1,8 +1,6 @@
 """Integrated Supplementary Figure S2 composed directly in Python.
 
-This replaces the manuscript-side LaTeX stitching of four supplementary PDFs
-with a single Matplotlib-composed appendix figure that controls panel geometry
-in one place.
+The module draws the four expression diagnostics in one Matplotlib figure.
 """
 
 from __future__ import annotations

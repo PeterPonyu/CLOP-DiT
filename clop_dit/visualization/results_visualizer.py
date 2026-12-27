@@ -813,7 +813,7 @@ class ResultsVisualizer:
             saved.append(self.output / "fig28_marker_completeness.pdf")
             plt.close(fig_mkr)
 
-        # ── Part VII: Manuscript rescue validation figures (Figs 32–35) ──
+        # ── Part VII: Validation figures (Figs 32–35) ──
         fig_pb = self.plot_pseudobulk_validation()
         if fig_pb:
             saved.append(self.output / "figS02a_pseudobulk_validation.pdf")
@@ -943,7 +943,7 @@ class ResultsVisualizer:
         )
 
     # ──────────────────────────────────────────────────────────────
-    # NEW: Figs 32–34 — Manuscript Rescue Validation Figures
+    # Figs 32–34 — Validation figures
     # ──────────────────────────────────────────────────────────────
 
     def plot_pseudobulk_validation(self, save: bool = True) -> Optional[plt.Figure]:

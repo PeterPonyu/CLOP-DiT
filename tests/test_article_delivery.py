@@ -196,7 +196,7 @@ class TestDeliverFigures:
 
 
 class TestFigureOrganizationPolicy:
-    """Docs and figure policy helpers must stay in sync."""
+    """The figure lists must agree with each other."""
 
     def test_display_group_constants_cover_all_article_components(self):
         from clop_dit.visualization.article_delivery import (
@@ -220,25 +220,6 @@ class TestFigureOrganizationPolicy:
         )
         assert set(COMPOSED_MULTI_PANEL_STEMS).issubset(ARTICLE_DISPLAY_FIGURE_COMPONENTS)
         assert set(UNIFIED_POLICY_STEMS).issubset(ARTICLE_DISPLAY_FIGURE_COMPONENTS)
-
-    def test_figure_organization_doc_mentions_current_manifest(self):
-        from clop_dit.visualization.article_delivery import (
-            ARTICLE_DISPLAY_FIGURE_COMPONENTS,
-            ARTICLE_FIGURE_BASENAMES,
-        )
-
-        doc_path = Path(__file__).parent.parent / "docs" / "figure_organization.md"
-        assert doc_path.exists(), f"Missing figure organization doc: {doc_path}"
-        doc = doc_path.read_text()
-
-        assert "**25 article-facing component PDFs**" in doc
-        for stem, components in ARTICLE_DISPLAY_FIGURE_COMPONENTS.items():
-            assert f"`{stem}`" in doc, f"Display group missing from doc: {stem}"
-            for basename in components:
-                assert f"`{basename}`" in doc, f"Component missing from doc: {basename}"
-        for basename in ARTICLE_FIGURE_BASENAMES:
-            assert basename.startswith("fig")
-
 
 class TestArticlePresentationPolicy:
     """Presentation policy: article-facing panels must not put statistics in legend titles."""

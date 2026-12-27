@@ -12,7 +12,7 @@ _long_description = (
 
 setup(
     name="clop-dit",
-    version="1.1.1",
+    version="1.1.2",
     author="Zeyu Fu",
     author_email="fuzeyu09@gmail.com",
     maintainer="Zeyu Fu",

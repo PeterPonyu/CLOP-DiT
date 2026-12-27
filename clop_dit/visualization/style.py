@@ -201,10 +201,8 @@ FONT_SMALL = 9
 FONT_HEATMAP_CELL = 9      # Heatmap cell annotations
 FONT_DENSE_YTICK = 9       # Dense y-axis tick labels
 
-# Canonical panel-label offsets (x, y axes-fraction). Allowlist-scoped per
-# the notes §A2-partial: Figures 2/3/4/5/7
-# sub-blocks consume these; the remaining ~145 ``add_panel_label`` call sites
-# keep their bespoke literals for now.
+# Panel-label offsets (x, y axes-fraction) of Figures 2, 3, 4, 5 and 7. Other
+# figures set their own offsets.
 PANEL_OFFSET_STD      = (-0.12, 1.04)  # default — most panels with ylabel at standard position
 PANEL_OFFSET_LEFT     = (-0.18, 1.04)  # panels with long y-tick strings or left-shifted axes
 PANEL_OFFSET_FARLEFT  = (-0.22, 1.04)  # panels with wide numeric ticks (e.g. "2.25", "120", "1.2")
