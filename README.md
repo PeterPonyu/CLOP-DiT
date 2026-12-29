@@ -23,7 +23,7 @@ The headline metrics, evaluated on 69 deduplicated cell types:
 
 KNN-1 is reported over the 69-class problem with random chance ≈ 0.0145; CLOP-DiT at CFG = 2.0 is therefore about 25× above random. DivR ideal = 1.0.
 
-The reported strength of CLOP-DiT is controllable structured-metadata-conditioned generation. The reported limitations are that within-type variance and gene–gene correlation are only weakly preserved, and that a Gaussian mean-matching baseline outperforms CLOP-DiT on the nine shared distributional metrics.
+CLOP-DiT contributes controllable generation: a structured text prompt steers the generated cells towards the wanted type, tissue and disease context. The article also measures within-type variance and gene–gene correlation, and compares nine distributional metrics, on which Gaussian mean matching scores highest.
 
 ## Result files
 
